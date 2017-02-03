@@ -14,11 +14,11 @@ You may need to [[compile wpa]] supplicant and cli if there is not a compatible 
 
 Using this method will allow updates to the wpa tools and allow you to install via apt.
 
-`apt install curl`
-
-`curl -s https://packagecloud.io/install/repositories/rolandoislas/drc-sim/script.deb.sh | bash`
-
-`apt update && apt install wpasupplicant-drc`
+```
+apt install curl
+curl -s https://packagecloud.io/install/repositories/rolandoislas/drc-sim/script.deb.sh | bash
+apt update && apt install wpasupplicant-drc
+```
 
 #### Installing deb with dpkg
 
@@ -26,13 +26,25 @@ Download the deb package you wish to install and run the following as root (repl
 
 `dpkg -i /path/to/pacakage.deb && apt-get install -f`
 
-### apt
+### Other Dependencies (apt)
 
 ```
 apt install \
 python2.7 python2.7-dev python-pip libffi-dev zlib1g-dev libjpeg62-turbo-dev net-tools wireless-tools sysvinit-utils \
-psmisc
+psmisc libavcodec-dev libswscale-dev
 ```
+
+### firmware-ralink
+
+You will need to have the non-free repo enabled.
+
+Edit `/etc/apt/sources.list`and the non-free repo. In the example line below, change the URL to the mirror your other repos use and change `jessie` to the appropriate release.
+
+`deb http://ftp.us.debian.org/debian/ jessie contrib non-free`
+
+Then run:
+
+`apt update && apt install firmware-ralink`
 
 ## Frontend
 \# -- // . ; TODO
