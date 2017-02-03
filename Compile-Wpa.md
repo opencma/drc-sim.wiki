@@ -19,3 +19,8 @@ echo CONFIG_LIBNL32=y >> .config
 # Make
 
 `make` (O.o)
+
+# Install
+
+`cp wpa_supplicant /usr/local/bin/wpa_supplicant_drc`
+`cp wpa_cli /usr/local/bin/wpa_cli_drc`
