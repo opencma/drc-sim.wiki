@@ -1,0 +1,4 @@
+- Follow the Debian [[install]] guide.
+- Replace `libjpeg62-turbo-dev` with `libjpeg8-dev`.
+- Replace `firmware-ralink` with `linux-firmware-nonfree` (<16.04) or `linux-firmware`.
+- Add 100% more `sudo`.
