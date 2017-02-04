@@ -64,6 +64,12 @@ Download an [archive](https://github.com/rolandoislas/drc-sim/archive/master.zip
 
 # Install drc-sim
 
-Change to the root directory of drc-sim. It should contain `setup.py`. If you are not using a virtualenv run this as root.
+Change to the root directory of drc-sim. It should contain `setup.py`.
 
 `python2 setup.py install`
+
+If you are using a [[virtualenv]] be sure to run the virtualenv python.
+
+`/path/to/virtualenv/bin/python setup.py install`
+
+Drc-sim is now installed. View the [[guide]] for connection instructions.
