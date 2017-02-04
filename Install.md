@@ -1,4 +1,4 @@
-This install guide is for Debian for Ubuntu see [[Install - Ubuntu]].
+This install guide is for Debian. For Ubuntu see [[Install - Ubuntu]].
 
 # Dependencies
 
@@ -72,4 +72,4 @@ If you are using a [[virtualenv]] be sure to run the virtualenv python.
 
 `/path/to/virtualenv/bin/python setup.py install`
 
-Drc-sim is now installed. View the [[guide]] for connection instructions.
+Drc-sim is now installed. View [[connecting]].
