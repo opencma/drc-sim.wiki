@@ -1,6 +1,21 @@
 Welcome to the drc-sim wiki!
 
-drc-sim allows you to connect to a Wii U, receive video, and send input.
+Drc-sim allows you to connect to a Wii U, receive video, and send input.
+
+# System Requirements
+
+## Minimum
+
+- Linux based OS
+- 2.8 GHz CPU
+- 5GHZ, 802.11n compatible wireless networking interface
+
+## Recommended
+
+- Debian/Ubuntu
+- 3+ GHz CPU
+- Wireless interface with rt2800usb chipset (e.g. Linksys AE1000)
+- Additional interface for normal network traffic
 
 # Install
 
