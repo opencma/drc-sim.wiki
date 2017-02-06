@@ -15,4 +15,4 @@ This will create a virtual environment in the directory you specify.
 
 <pre>source /path/to/virtualenv/directory/<b>bin/activate</b></pre>
 
-You can now [[installInstall#install-drc-sim]] drc-sim into the virtualenv.
+You can now [[install|Install#install-drc-sim]] drc-sim into the virtualenv.
