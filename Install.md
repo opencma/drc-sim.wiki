@@ -31,7 +31,7 @@ Download the deb package you wish to install and run the following as root (repl
 ```
 apt install \
 python2.7 python2.7-dev python-pip libffi-dev zlib1g-dev libjpeg62-turbo-dev net-tools wireless-tools sysvinit-utils \
-psmisc libavcodec-dev libswscale-dev rfkill
+psmisc libavcodec-dev libswscale-dev rfkill isc-dhcp-client
 ```
 
 ## Frontend
