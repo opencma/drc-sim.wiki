@@ -34,10 +34,6 @@ python2.7 python2.7-dev python-pip libffi-dev zlib1g-dev libjpeg62-turbo-dev net
 psmisc libavcodec-dev libswscale-dev rfkill isc-dhcp-client
 ```
 
-## Frontend
-\# -- // . ; TODO
-
-
 ## Optional (QoL):
 
 `git`
