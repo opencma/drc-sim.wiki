@@ -9,10 +9,10 @@
 # Modify Config
 
 ```
-cd drc-hostap/wpa_supplicant
-cp defconfig .config
-echo CONFIG_WPS=y >> .config
-echo CONFIG_TENDONIN=y >> .config
+cd drc-hostap/wpa_supplicant && \
+cp defconfig .config && \
+echo CONFIG_WPS=y >> .config && \
+echo CONFIG_TENDONIN=y >> .config && \
 echo CONFIG_LIBNL32=y >> .config
 ```
 
