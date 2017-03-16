@@ -1,3 +1,1 @@
-- Follow the Debian [[install]] guide.
-- Replace `libjpeg62-turbo-dev` with `libjpeg8-dev`.
-- Add 100% more `sudo`.
+- Follow the Debian [[install|install - debian]] guide.
