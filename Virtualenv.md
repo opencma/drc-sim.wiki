@@ -3,16 +3,26 @@ This is useful for maintaining program specific dependencies.
 
 # Install virtualenv
 
-`python2 -m pip install virtualenv`
+`python -m pip install virtualenv`
 
 # Create Virtualenv
 
 This will create a virtual environment in the directory you specify.
 
-`python2 -m virtualenv /path/to/virtualenv/directory`
+`python -m virtualenv /path/to/virtualenv/directory`
 
 # Activate Virtualenv
 
 <pre>source /path/to/virtualenv/directory/<b>bin/activate</b></pre>
 
 You can now [[install|Install#install-drc-sim]] drc-sim into the virtualenv.
+
+# Running in virtualenv
+
+If not running a shell session as root the **virtualenv's python** must be used with `sudo`.
+
+Example: 
+
+`sudo /path/to/virtualenv/directory/bin/python setup.py install`
+
+`sudo /path/to/virtualenv/directory/bin/python drc-sim-backend.py`
