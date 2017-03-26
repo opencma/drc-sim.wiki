@@ -1,0 +1,23 @@
+The install script is new and has not been tested on anything other than Debian 8 running as root.
+If for some reason there is an issue with an install on a Debian based OS, post it to the [issue tracker](https://github.com/rolandoislas/drc-sim/issues).
+
+Note: The commands below reference the `develop` branch. The script has not yet made it to `master`.
+
+# Easiest Install
+
+The following command downloads and executes the script directly.
+
+`curl https://raw.githubusercontent.com/rolandoislas/drc-sim/develop/install.sh | sudo bash -s develop`
+
+# Easy Install
+
+While still easy, it's not a single line. It is, however, a good idea to read the script that is about to be executed with root privileges.
+
+```
+wget https://raw.githubusercontent.com/rolandoislas/drc-sim/develop/install.sh
+vim install.sh
+sudo bash ./install.sh
+```
+# Post Install
+
+Now onto [[connecting]].
