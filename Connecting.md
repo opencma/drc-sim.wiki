@@ -1,7 +1,7 @@
 After [installing](Install) drc-sim, the process of connecting to the Wii U can begin.
 
 This guide has been updated for drc-sim version 1.3 and newer. See this pages
-[history](./6ea2c30f5124ed540d93214a9d88e3951af618f1) for and older guide.
+[history](https://github.com/rolandoislas/drc-sim/wiki/Connecting/_history) for and older guide.
 
 If any errors are encountered see [[errors]] before creating a new issue.
 
