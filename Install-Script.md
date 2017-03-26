@@ -7,7 +7,7 @@ Note: The commands below reference the `develop` branch. The script has not yet 
 
 The following command downloads and executes the script directly.
 
-`curl https://raw.githubusercontent.com/rolandoislas/drc-sim/develop/install.sh | sudo bash -s develop`
+`curl -s https://raw.githubusercontent.com/rolandoislas/drc-sim/develop/install.sh | sudo bash -s develop`
 
 # Easy Install
 
