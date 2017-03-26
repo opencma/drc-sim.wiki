@@ -1,75 +1,49 @@
 After [installing](Install) drc-sim, the process of connecting to the Wii U can begin.
 
-This guide will make use of the helper script `drc-sim-helper.py`. To handle this manually, see justjake's drc-sim-keyboard [readme](https://github.com/justjake/drc-sim-keyboard/blob/master/README.md#connect-to-the-wii-u).
+This guide has been updated for drc-sim version 1.3 and newer. See this pages
+[history](6ea2c30f5124ed540d93214a9d88e3951af618f1) for and older guide.
+
+If any errors are encountered see [[errors]] before creating a new issue.
 
 # Network Addresses
 
-The Wii U <> gamepad wireless access point uses the gateway IP `192.168.1.1`, the gamepad (and drc-sim) use `192.168.1.11`, and the Wii U uses `192.168.1.10`. The easiest network configuration, with normal network traffic, would avoid the `192.168.1.x` gateway and DHCP/static IPs.
+The Wii U <> gamepad wireless access point uses the gateway IP `192.168.1.1`, the gamepad (and drc-sim) use
+`192.168.1.11`, and the Wii U uses `192.168.1.10`. The easiest network configuration, with normal network traffic,
+would avoid the `192.168.1.x` gateway and DHCP/static IPs.
 
 Setting the IP of a router to `192.168.2.1` avoids conflicts with the Wii U and any modems using `192.168.0.1`.
 
-# Helper Script
+# Running | GUI
 
-The helper script can handle pairing (syncing) with the Wii U and starting `drc-sim-backend.py`.
+Depending on the [[install]] method used the server can be launch via:
 
-Run it with (as root):
+- A GUI icon (DRC SIM Server) if a desktop with an application manager/list is installed.
 
-`drc-sim-helper.py`
+- `drc-sim-backend`
 
-This will display an interactive menu.
+- `drc-sim-backend.py`
 
 ## Getting the Key
 
-`get_key`
+**The Wii U must be in gamepad sync mode to pair and obtain authentication details.**
 
-### Wireless Interface
+From the "Get Key" tab on the GUI select the interface to use when connecting to the Wii U.
+Next, enter the code shown by the Wii U by pressing the card suit icons in order.
 
-System interfaces will be scanned and compatible wireless interfaces will be shown. If no interfaces are shown the system has no 5Ghz wireless interfaces available.
+## Running the Server
 
-Enter the number that corresponds to the wireless card (preferably not the active interface) that will connect to the Wii U.
+**Ensure DRC Sim Server is already paired to the Wii U.**
 
-### Network Manager (optional)
+From the "Run Server" tab and select a Wii U and normal traffic interface. Click start and wait for a connection to be
+established.
 
-If the system has network-manager, there will be a prompt to set the previously chosen interface to unmanaged. This prevents network-manager from using this interface, allowing the helper script to connect to the Wii U (wpa_supplicant_drc). Unfortunately, it also prevents network-manger from using the interface for normal wireless connections.
+Note: If a loopback interface (e.g. lo) is selected, only a client running on the same computer as the server will
+be able to connect.
 
-**Network connectivity will be lost if the interface chosen is the system's primary interface.**
+# Running | CLI
 
-Note: `/etc/NetworkManager/NetworkManager.conf` is modified with the interface's MAC address added as an unmanaged device.
+The CLI can only be used by calling the `drc-sim-backend.py` script directly.
 
-### PIN
+See its help documentation. `drc-sim-backend.py -h`
 
-At this point, a prompt for the WII U's pairing PIN will be displayed.
-
-Start gamepad sync mode on the Wii U.
-
-The screen will show a spade/heart/diamond/clover in a certain order.
-
-♠ (spade) = 0 ♥ (heart) = 1 ♦ (diamond) = 2 ♣ (clover) = 3
-
-Example: ♣♠♥♦ (clover, spade, heart, diamond) would equal 3012
-
-Enter the key as four numbers. [Need Help](http://jsfiddle.net/rolandoislas/175p276s/embedded/result/)
-
-### Searching/Connecting
-
-The helper script will now search for the Wii U network and if found will attempt to pair with the provided PIN.
-
-If it is successful the authentication data will be saved to `~/.drc-sim/connect_to_wii_u.conf`.
-
-## Running Server
-
-`run_server`
-
-### Wireless Interface and Network Manager
-
-Follow the previous steps for selecting the interface and dealing with Network Manager.
-
-### Normal Interface
-
-A list of interfaces, not including the Wii U interface, that are available on the system will be shown. 
-
-Select an interface here that will be used for normal network traffic.
-
-### Status
-
-The status of `wpa_supplicant` and `drc-sim-backend` will be shown. When starting it can take a while for a connection to the Wii U to be established.
+TODO
