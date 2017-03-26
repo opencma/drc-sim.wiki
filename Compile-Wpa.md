@@ -10,17 +10,15 @@
 
 ```
 cd drc-hostap/wpa_supplicant && \
-cp defconfig .config && \
-echo CONFIG_WPS=y >> .config && \
-echo CONFIG_TENDONIN=y >> .config && \
-echo CONFIG_LIBNL32=y >> .config
+cp ../conf/wpa_supplicant.config ./.config
 ```
 
 # Make
 
-`make` (O.o)
+`make`
 
 # Install
-
-`cp wpa_supplicant /usr/local/bin/wpa_supplicant_drc`
-`cp wpa_cli /usr/local/bin/wpa_cli_drc`
+```
+cp wpa_supplicant /usr/local/bin/wpa_supplicant_drc && \
+cp wpa_cli /usr/local/bin/wpa_cli_drc
+```
