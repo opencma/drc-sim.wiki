@@ -1,32 +1,14 @@
-This install guide is for Debian. For Ubuntu see [[Install - Ubuntu]].
+This install guide is for Debian based distros.
 
 # Dependencies
 
 Before continuing, ensure the [[system requirements|Home#system-requirements]] are met.
 
-## Backend
+## wpa_supplicant_drc and wpa_cli_drc
 
-### wpa_supplicant_drc and wpa_cli_drc
+You will need to [[compile wpa]] supplicant and cli from source.
 
-You may need to [[compile wpa]] supplicant and cli if there is not a compatible package available to you [on this repo](https://packagecloud.io/rolandoislas/drc-sim).
-
-#### Adding the Repo
-
-Using this method will allow updates to the wpa tools and allow you to install via apt.
-
-```
-apt install curl
-curl -s https://packagecloud.io/install/repositories/rolandoislas/drc-sim/script.deb.sh | bash
-apt update && apt install wpasupplicant-drc
-```
-
-#### Installing a Deb with dpkg
-
-Download the deb package you wish to install and run the following as root (replace the path with the real one):
-
-`dpkg -i /path/to/pacakage.deb && apt-get install -f`
-
-### Other Dependencies (apt)
+## Other Dependencies (apt)
 
 ```
 apt install \
@@ -50,6 +32,6 @@ Download an [archive](https://github.com/rolandoislas/drc-sim/archive/master.zip
 
 Change to the root directory of drc-sim. It should contain `setup.py`. A [[virtualenv]] can also be used.
 
-`python2 setup.py install`
+`python setup.py install`
 
 Drc-sim is now installed. View [[connecting]].
