@@ -1,7 +1,8 @@
-The install script is new and has not been tested on anything other than Debian 8 running as root.
+**The install script supports only Debian based OSes at this time.**
+
 If for some reason there is an issue with an install on a Debian based OS, post it to the [issue tracker](https://github.com/rolandoislas/drc-sim/issues).
 
-Note: The commands below reference the `develop` branch. The script has not yet made it to `master`.
+Note: The commands below reference the `develop` branch. The install script has not yet made it to `master`.
 
 # Easiest Install
 
