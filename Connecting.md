@@ -42,8 +42,22 @@ be able to connect.
 
 # Running | CLI
 
-The CLI can only be used by calling the `drc-sim-backend.py` script directly.
+The CLI can be used by calling the `drc-sim-backend.py` script directly or the `drc-sim-backend` script installed by the [[install script]].
 
-See its help documentation. `drc-sim-backend.py -h`
+See its help documentation. `drc-sim-backend -h`
 
-TODO
+## Run Server
+
+`drc-sim-backend --cli run_server <wii_u_interface> <normal_interface>`
+
+## Get Key
+
+`drc-sim-backend --cli get_key <wii_u_interface> <wps_pin>`
+
+### wps_pin
+
+♠ (spade) = 0 ♥ (heart) = 1 ♦ (diamond) = 2 ♣ (clover) = 3
+
+Example: ♣♠♥♦ (clover, spade, heart, diamond) would equal 3012
+
+Enter the key as [four numbers](http://jsfiddle.net/rolandoislas/175p276s/embedded/result/).
