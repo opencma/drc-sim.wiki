@@ -1,4 +1,4 @@
-By default DRC Sim Server stores logs in `~/.drc-sim/log`. This is usually  `/root/.drc-sim/log` if the backend is run through the GUI launcher (gksu) or as root (su). Results will vary if ran using sudo.
+By default DRC Sim Server stores logs in `~/.drc-sim/log`. This is usually  `/root/.drc-sim/log` if the backend is launched via the GUI launcher (gksu) or as root (su). Results will vary if launched using sudo.
 
 The level of log determines what will be logged.
 
