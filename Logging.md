@@ -4,6 +4,8 @@ The level of log determines what will be logged.
 
 # Log Levels
 
+Use a logging parameter to specify log level (e.g. `drc-sim-backend --debug`).
+
 - INFO - Normal level
 - DEBUG `--debug` - Debug application flow
 - EXTRA `--extra` - Extra data
