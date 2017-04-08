@@ -11,7 +11,7 @@ See [[Wireless Interface]] for more info about the required wireless peripheral.
 ## Minimum
 
 - Linux based OS
-- 2.8 GHz CPU
+- 2.4 GHz CPU
 - 5GHZ, 802.11n compatible wireless networking interface
 
 ## Recommended
