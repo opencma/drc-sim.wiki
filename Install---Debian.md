@@ -12,13 +12,13 @@ You will need to [[compile wpa]] supplicant and cli from source.
 
 ```
 apt install \
-python2.7 python2.7-dev python-pip libffi-dev zlib1g-dev libjpeg-dev net-tools wireless-tools sysvinit-utils \
+python3 python3-dev python3-pip libffi-dev zlib1g-dev libjpeg-dev net-tools wireless-tools sysvinit-utils \
 psmisc libavcodec-dev libswscale-dev rfkill isc-dhcp-client ifmetric python-tk
 ```
 
 ## Optional (QoL):
 
-`git`
+`git gksu`
 
 # Getting drc-sim
 
@@ -32,6 +32,6 @@ Download an [archive](https://github.com/rolandoislas/drc-sim/archive/master.zip
 
 Change to the root directory of drc-sim. It should contain `setup.py`. A [[virtualenv]] can also be used.
 
-`python setup.py install`
+`python3 setup.py install`
 
 Drc-sim is now installed. View [[connecting]].
