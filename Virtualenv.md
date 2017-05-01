@@ -3,13 +3,13 @@ This is useful for maintaining program specific dependencies.
 
 # Install virtualenv
 
-`python -m pip install virtualenv`
+`python3 -m pip install virtualenv`
 
 # Create Virtualenv
 
 This will create a virtual environment in the directory you specify.
 
-`python -m virtualenv /path/to/virtualenv/directory`
+`python3 -m virtualenv -p python3 /path/to/virtualenv/directory`
 
 # Activate Virtualenv
 
@@ -23,6 +23,6 @@ If not running a shell session as root the **virtualenv's python** must be used 
 
 Example: 
 
-`sudo /path/to/virtualenv/directory/bin/python setup.py install`
+`sudo /path/to/virtualenv/directory/bin/python3 setup.py install`
 
-`sudo /path/to/virtualenv/directory/bin/python drc-sim-backend.py`
+`sudo /path/to/virtualenv/directory/bin/python3 drc-sim-backend.py`
