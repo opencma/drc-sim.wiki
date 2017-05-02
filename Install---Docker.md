@@ -5,13 +5,13 @@
 
 # Installing the Image
 
-The [Docker hub](https://hub.docker.com/r/rolandoislas/drc-sim/) option:
+The [Docker hub](https://hub.docker.com/r/drcsim/drcsim/) option:
 
-`docker pull rolandoislas/drc-sim`
+`docker pull drcsim/drcsim`
 
 Alternatively, an image can be created directly from the repo.
 
-`docker build --tag=drc-sim /path/to/repo`
+`docker build --tag=drcsim /path/to/repo`
 
 # Running Docker
 
@@ -21,8 +21,8 @@ Create a volume for persistent storage.
 
 The Docker image has the same syntax as running from the [[CLI normally|Connecting#running--cli]].
 
-`docker run -p=50000-50002 --net=host --privileged -v=drc:/root/.drc-sim rolandoislas/drc-sim <command>`
+`docker run -p=50000-50002 --net=host --privileged -v=drc:/root/.drc-sim drcsim/drcsim <command>`
 
 Interfaces can be listed with ifconfig:
 
-`docker run --net=host --privileged --entrypoint /sbin/ifconfig rolandoislas/drc-sim -a`
+`docker run --net=host --privileged --entrypoint /sbin/ifconfig drcsim/drcsim -a`
