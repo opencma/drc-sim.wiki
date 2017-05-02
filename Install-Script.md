@@ -2,6 +2,8 @@
 
 If for some reason there is an issue with an install on a Debian based OS, post it to the [issue tracker](https://github.com/rolandoislas/drc-sim/issues).
 
+If updating from a version prior to 1.5 uninstall the current version before upgrading.
+
 # Easy Install
 
 The following command downloads and executes the script directly.
