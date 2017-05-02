@@ -4,3 +4,4 @@
 - [[Install Script]]
 - [[Install - Debian]]
 - [[Install - Ubuntu]]
+- [[Install - Docker]]
