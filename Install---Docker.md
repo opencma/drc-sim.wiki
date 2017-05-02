@@ -22,3 +22,7 @@ Create a volume for persistent storage.
 The Docker image has the same syntax as running from the [[CLI normally|Connecting#running--cli]].
 
 `docker run -p=50000-50002 --net=host --privileged -v=drc:/root/.drc-sim rolandoislas/drc-sim <command>`
+
+Interfaces can be listed with ifconfig:
+
+`docker run --net=host --privileged --entrypoint /sbin/ifconfig rolandoislas/drc-sim -a`
