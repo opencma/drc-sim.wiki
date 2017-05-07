@@ -13,7 +13,7 @@ Check the logs at `~/.drc-sim/log`.
 
 ## nl80211: Could not set interface '<interface_name>' UP
 
-If this is in the log attmept to bring the interface up with ifconfig.
+If this is in the log `wpa_supplicant_drc.log`, attempt to bring the interface up with ifconfig.
 
 `ifconfig <interface_name> up`
 
