@@ -40,6 +40,12 @@ established.
 Note: If a loopback interface (e.g. lo) is selected, only a client running on the same computer as the server will
 be able to connect.
 
+### Initial Setup
+
+When connecting to a Wii U that has not had its initial setup completed, a region must be selected. If an appropriate region is not available for the Wii U, select `NA` (North America) to complete the setup. Afterward, regular connections should use `None` or the **appropriate** region.
+
+Want to add a region? See [[Region Data]].
+
 # Running | CLI
 
 The CLI can be used by calling the `drc-sim-backend.py` script directly or the `drc-sim-backend` script installed by the [[install script]].
