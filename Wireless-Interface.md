@@ -8,12 +8,11 @@ To see the frequencies of all wireless devices run:
 
 `iwlist frequency`
 
-For 802.11 standards compatibility (e.g. a,b,g,n):
+# Compatible USB Devices
 
-`ifconfig -a`
+- [List of rt2800 devices](https://wiki.debian.org/rt2800usb) - These should just work.
+- [Panda N600](http://a.co/6E1Gwa3) - [Confirmed Working](https://gbatemp.net/threads/guide-hacking-the-wii-u-without-a-gamepad.469275/)
 
-# rt2800usb
+# Incompatible Devices
 
-Wireless interfaces with the rt2800usb chipset work well with drc-sim.
-
-[List of rt2800 devices](https://wiki.debian.org/rt2800usb)
+- OURLINK AC600
