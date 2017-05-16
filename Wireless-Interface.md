@@ -15,4 +15,4 @@ To see the frequencies of all wireless devices run:
 
 # Incompatible Devices
 
-- OURLINK AC600
+- Any Realtek devices - See [this issue](https://github.com/rolandoislas/drc-hostap/issues/1).
