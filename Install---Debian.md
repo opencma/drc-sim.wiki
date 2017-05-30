@@ -8,6 +8,12 @@ Before continuing, ensure the [[system requirements|Home#system-requirements]] a
 
 You will need to [[compile wpa]] supplicant and cli from source.
 
+## drc_sim_c
+
+Version 2.0 and newer rely on a C++ backend.
+
+See [its repo](https://github.com/rolandoislas/drc-sim-c#building) for build instructions.
+
 ## Other Dependencies (apt)
 
 ```
@@ -32,6 +38,10 @@ Download an [archive](https://github.com/rolandoislas/drc-sim/archive/master.zip
 
 Change to the root directory of drc-sim. It should contain `setup.py`. A [[virtualenv]] can also be used.
 
-`python3 setup.py install`
+`sudo ./install.sh local`
+
+or the Python method
+
+`sudo python3 setup.py install`
 
 Drc-sim is now installed. View [[connecting]].
