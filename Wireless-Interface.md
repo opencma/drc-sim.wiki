@@ -1,11 +1,11 @@
 A 5GHz, 802.11n compatible wireless interface that can enter AP mode is required to run drc-sim.
 
-The system should have the propers drivers installed before attempting to [[run|connecting]] or [[install]] drc-sim.
+The system should have the proper drivers installed before attempting to [[run|connecting]] or [[install]] drc-sim.
 
 # Compatible USB Devices
 
 - [List of rt2800 devices](https://wiki.debian.org/rt2800usb) - These should just work.
-  + [Panda N600](http://a.co/6E1Gwa3) - [Confirmed Working](https://gbatemp.net/threads/guide-hacking-the-wii-u-without-a-gamepad.469275/)
+  + [Panda N600](https://smile.amazon.com/dp/B00U2SIS0O) - [Confirmed Working](https://gbatemp.net/threads/guide-hacking-the-wii-u-without-a-gamepad.469275/)
   + Linksys AE1000 - Confirmed Working
   + TP-Link TL-WDN3200 - [Confirmed Working](https://rememberdontsearch.wordpress.com/2014/01/05/libdrc-wiiu-linux-setup-with-rt2800usb/)
 
