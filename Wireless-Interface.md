@@ -4,9 +4,12 @@ The system should have the proper drivers installed before attempting to [[run|c
 
 # Compatible USB Devices
 
-- [List of rt2800 devices](https://wiki.debian.org/rt2800usb) - These should just work.
-  + [Panda N600](https://smile.amazon.com/dp/B00U2SIS0O) - [Confirmed Working](https://gbatemp.net/threads/guide-hacking-the-wii-u-without-a-gamepad.469275/)
-  + Linksys AE1000 - Confirmed Working
+- [Panda N600](https://smile.amazon.com/dp/B00U2SIS0O) - [Confirmed Working](https://gbatemp.net/threads/guide-hacking-the-wii-u-without-a-gamepad.469275/)
+- Linksys AE1000 - Confirmed Working
+
+## Untested
+
+- [List of rt2800 devices](https://wiki.debian.org/rt2800usb) - These might work.
 
 # Incompatible Devices
 
